@@ -1,0 +1,26 @@
+{
+  "name": "everton-ticket-scraper",
+  "version": "1.0.0",
+  "description": "Continuous scraper for Everton FC ticket on-sale events",
+  "main": "everton-ticket-scraper.js",
+  "scripts": {
+    "start": "node everton-ticket-scraper.js",
+    "dev": "node everton-ticket-scraper.js"
+  },
+  "keywords": [
+    "scraper",
+    "tickets",
+    "everton",
+    "web-scraping",
+    "puppeteer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
